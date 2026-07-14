@@ -1,0 +1,6 @@
+{
+  "name": "AV-Stock Co",
+  "description": "Sistema de inventario inteligente para equipos audiovisuales en Colombia, optimizado para técnicos y eventos, con análisis de imágenes mediante Gemini AI.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
